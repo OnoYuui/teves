@@ -127,7 +127,6 @@ namespace mv{
         inline auto operator /= (const vec2t<A>&) noexcept -> vec2t<A>&;
         inline auto operator %= (const vec2t<A>&) noexcept -> vec2t<A>&;
     
-        inline auto operator = (A)                noexcept -> vec2t<A>&;
         inline auto operator = (const vec2t<A>&)           -> vec2t<A>& =default;
         inline auto operator = (vec2t<A>&&)                -> vec2t<A>& =default;
 
