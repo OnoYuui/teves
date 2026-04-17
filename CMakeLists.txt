@@ -11,10 +11,6 @@ target_include_directories(matvec
     $<INSTALL_INTERFACE:include>
 )
 
-#install(TARGETS mv)
-#install(FILES include/matvec2.hpp DESTINATION include)
-#install(DIRECTORY include/mv DESTINATION include)
-
-add_executable(test src/test.cpp)
-target_link_libraries(test matvec)
-#install(test)
+install(TARGETS matvec)
+install(FILES include/matvec.hpp DESTINATION include)
+install(DIRECTORY include/matvec DESTINATION include)
